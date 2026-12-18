@@ -33,7 +33,7 @@ jobs:
         run: |
           docker build -t ${{ secrets.DOCKER_USERNAME }}/main:latest .
     
-      # Step 7: Push Docker image
+      # Step 7: Push Docker Image
       - name: Push Docker Image
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: |
